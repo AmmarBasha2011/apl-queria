@@ -1,0 +1,20 @@
+{
+  "name": "queria",
+  "package": "queria",
+  "version": "1.0.0",
+  "title": "مكتبة queria للغة APL",
+  "description": "مكتبة queria للغة APL. كلمات عربية للغة APL تلف حزمة queria.",
+  "entry": "queria_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "queria"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "queria"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-queria"
+}

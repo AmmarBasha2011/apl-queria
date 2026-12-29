@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة queria للغة APL
 
 مكتبة queria للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `queria`.
